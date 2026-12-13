@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MI Real">
+<title>MI Real</title>
+<link rel="stylesheet" href="style.css?v=0.2">
+</head>
+<body>
+<aside id="side">
+  <div class="side-top">
+    <div class="brand">MI Real <span id="ver">0.2</span></div>
+    <input id="q" type="search" placeholder="Поиск: название, автор, стиль" autocomplete="off">
+    <label class="chk"><input id="onlyMine" type="checkbox"> только с моими правками</label>
+    <div id="count"></div>
+  </div>
+  <div id="list"></div>
+  <div class="side-bot">
+    <button id="bNew">＋ Новая цифровка</button>
+    <button id="bImport">Открыть архив iReal…</button>
+    <button id="bBackup">Сохранить правки в файл</button>
+    <button id="bRestore">Загрузить правки из файла</button>
+    <input id="fImport" type="file" accept=".html,.htm,.txt" hidden>
+    <input id="fRestore" type="file" accept=".json" hidden>
+  </div>
+</aside>
+<main id="main">
+  <div id="bar">
+    <button id="bSide" title="Список тем">☰</button>
+    <input id="iTitle" class="grow" placeholder="Название">
+    <input id="iComposer" placeholder="Автор">
+    <input id="iStyle" placeholder="Стиль">
+    <label>Тон. <select id="sKey"></select></label>
+    <label>Тактов в строке <select id="sPer"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select></label>
+    <label class="chk"><input id="cRh" type="checkbox"> место под ритм везде</label>
+    <button id="bUndo" title="Отменить (⌘Z)">↶ Отменить</button>
+    <button id="bPrint">Печать / PDF</button>
+    <button id="bIreal" title="Открыть эту тему в iReal Pro (без ритма)">В iReal Pro</button>
+    <button id="bIrealFile" title="Файл .html со всеми изменёнными темами для iReal Pro">Файл для iReal</button>
+    <button id="bRevert">Вернуть оригинал</button>
+    <span id="status"></span>
+  </div>
+  <div id="scroll"><div id="sheet"></div></div>
+  <div id="panel" hidden></div>
+</main>
+<script src="core.js?v=0.2"></script>
+<script src="data/jazz1300.js?v=0.2"></script>
+<script src="app.js?v=0.2"></script>
+</body>
+</html>
